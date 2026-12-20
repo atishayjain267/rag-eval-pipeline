@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "What title might be given to a shared system built for gathering, compiling, labeling, and releasing models?",
+    "expected_answer": "National AI Marketplace (NAIM)",
+    "key_fact": "National AI Marketplace (NAIM)",
+    "answerable": true,
+    "original_question": "What is the name of the common platform that could be created focusing on data collection, aggregation, annotation, and deployable models?"
+  },
+  {
+    "id": 2,
+    "question": "From what foundational structure do the majority of debates regarding machine ethics originate?",
+    "expected_answer": "FAT framework",
+    "key_fact": "FAT framework (Fairness, Accountability and Transparency)",
+    "answerable": true,
+    "original_question": "Which framework are most discussions on ethical considerations of AI derived from?"
+  },
+  {
+    "id": 3,
+    "question": "What state administrations have pledged massive financial investments toward advancing and integrating artificial intelligence?",
+    "expected_answer": "China, USA, France and Japan",
+    "key_fact": "China, USA, France and Japan have committed",
+    "answerable": true,
+    "original_question": "Which national governments have committed significant public spending for AI technology development and adoption?"
+  },
+  {
+    "id": 4,
+    "question": "Based on the referenced EY and NASSCOM research, what proportion of laborers will perform brand-new roles or transformed tasks by the year 2022?",
+    "expected_answer": "Around 46% of the workforce",
+    "key_fact": "around 46% of the workforce",
+    "answerable": true,
+    "original_question": "According to the study by EY and NASSCOM cited in the text, what percentage of the workforce will be engaged in entirely new jobs or radically changed skillsets by 2022?"
+  },
+  {
+    "id": 5,
+    "question": "Besides Education, Smart Cities and Infrastructure, and Smart Mobility and Transportation, what other pair of target areas is NITI Aayog focusing on for artificial intelligence solutions?",
+    "expected_answer": "Healthcare and Agriculture",
+    "key_fact": "In addition to Healthcare and Agriculture, focus sectors include",
+    "answerable": true,
+    "original_question": "Which two focus sectors in addition to Education, Smart Cities and Infrastructure, and Smart Mobility and Transportation are targeted by NITI Aayog for AI intervention?"
+  },
+  {
+    "id": 6,
+    "question": "Whose words are cited in the excerpt concerning upcoming commercial strategies for the upcoming 10,000 new enterprises?",
+    "expected_answer": "Kevin Kelley",
+    "key_fact": "This vision is perhaps best put by author Kevin Kelley:",
+    "answerable": true,
+    "original_question": "Which author is quoted in the passage regarding the business plans for the next 10,000 startups?"
+  },
+  {
+    "id": 7,
+    "question": "What entity is nearing completion to release an initiative building a nationwide collection of organized and reviewed disease-related visuals?",
+    "expected_answer": "NITI Aayog",
+    "key_fact": "NITI Aayog is in an advanced stage",
+    "answerable": true,
+    "original_question": "Which organization is in an advanced stage for launching a programme to develop a national repository of annotated and curated pathology images?"
+  },
+  {
+    "id": 8,
+    "question": "What newborn discipline deals with measuring cancer characteristics comprehensively through numerous metric picture measurements?",
+    "expected_answer": "AI based Radiomics",
+    "key_fact": "AI based Radiomics is an emerging field",
+    "answerable": true,
+    "original_question": "What is the emerging field that refers to the comprehensive quantification of tumor phenotypes by applying a large number of quantitative imaging features?"
+  },
+  {
+    "id": 9,
+    "question": "Across multiple Indian regions, what quantity of Aspirational Districts utilize the collaboration between NITI Aayog and IBM for forecasting harvest outcomes?",
+    "expected_answer": "10 Aspirational Districts",
+    "key_fact": "10 Aspirational Districts",
+    "answerable": true,
+    "original_question": "How many Aspirational Districts across various Indian states are implementing the NITI Aayog and IBM crop yield prediction project?"
+  },
+  {
+    "id": 10,
+    "question": "During 2016, what amount did educational institutions worldwide invest in educational technology, also known as EdTech?",
+    "expected_answer": "Nearly USD160 billion",
+    "key_fact": "nearly USD160 billion on education technology, or ‘EdTech’, in 2016",
+    "answerable": true,
+    "original_question": "How much did schools globally spend on education technology, or EdTech, in 2016?"
+  },
+  {
+    "id": 11,
+    "question": "In the year 2011, approximately what fraction of inhabitants resided in municipal zones?",
+    "expected_answer": "31%",
+    "key_fact": "estimated to be 31% in 2011",
+    "answerable": true,
+    "original_question": "What was the estimated percentage of the population living in urban areas in 2011?"
+  },
+  {
+    "id": 12,
+    "question": "What count of urban areas has been chosen to participate in India's Smart Cities Mission?",
+    "expected_answer": "99 cities",
+    "key_fact": "99 cities have been selected",
+    "answerable": true,
+    "original_question": "How many cities have been selected as part of the Smart Cities Mission in India?"
+  },
+  {
+    "id": 13,
+    "question": "Between 2012 and 2017, how many railway mishaps happened because of a train coming off the tracks?",
+    "expected_answer": "53%",
+    "key_fact": "53% of them due to derailment",
+    "answerable": true,
+    "original_question": "What percentage of train accidents between 2012-2017 were due to derailment?"
+  },
+  {
+    "id": 14,
+    "question": "During the timeframe from 2001 through 2016, how many academic papers originated from higher education institutions?",
+    "expected_answer": "86%",
+    "key_fact": "universities contributing 86% of all publications",
+    "answerable": true,
+    "original_question": "What percentage of research publications came from universities between 2001 and 2016?"
+  },
+  {
+    "id": 15,
+    "question": "Out of the leading ten entities for corporate studies papers published between 2001 and 2016, which single one originated from India?",
+    "expected_answer": "TCS",
+    "key_fact": "only one Indian company in top-10 (TCS)",
+    "answerable": true,
+    "original_question": "Which company was the only Indian company in the top 10 for industry research publications from 2001 to 2016?"
+  },
+  {
+    "id": 16,
+    "question": "In the year 2016, which American businesses topped the globe in machine intelligence studies?",
+    "expected_answer": "Microsoft, Google and IBM",
+    "key_fact": "Microsoft, Google and IBM, all US companies",
+    "answerable": true,
+    "original_question": "Which US companies were the world's leading companies in AI research in 2016?"
+  },
+  {
+    "id": 17,
+    "question": "What monetary limits apply to the funding allocation for COREs for AI?",
+    "expected_answer": "INR 50 crore to INR 100 crore per CORE",
+    "key_fact": "INR 50 crore – INR 100 crore per CORE",
+    "answerable": true,
+    "original_question": "What is the financial component range for COREs for AI?"
+  },
+  {
+    "id": 18,
+    "question": "Within machine intelligence contexts, what does the acronym ICTAI stand for?",
+    "expected_answer": "International Centers for Transformational Artificial Intelligence",
+    "key_fact": "International Centers for Transformational Artificial Intelligence",
+    "answerable": true,
+    "original_question": "What does ICTAI stand for in the context of artificial intelligence?"
+  },
+  {
+    "id": 19,
+    "question": "Under which designated domain do Computer Vision and IoT fall?",
+    "expected_answer": "Sensory AI",
+    "key_fact": "Sensory AI (Computer Vision, IoT etc.)",
+    "answerable": true,
+    "original_question": "Which specific focus area includes Computer Vision and IoT?"
+  },
+  {
+    "id": 20,
+    "question": "What supreme administrative authority oversees ICTAIs as noted in the text?",
+    "expected_answer": "ICTAI Inc",
+    "key_fact": "ICTAI Inc., the overall governing body",
+    "answerable": true,
+    "original_question": "What is the overall governing body for ICTAIs mentioned in the document?"
+  },
+  {
+    "id": 21,
+    "question": "Whose progress in spoken language understanding was demonstrated via Duplex?",
+    "expected_answer": "Google",
+    "key_fact": "Google’s advances in NLP",
+    "answerable": true,
+    "original_question": "Which company's advances in natural language processing were underlined by Duplex?"
+  },
+  {
+    "id": 22,
+    "question": "At present, what share of the total workforce in India is employed by the business process outsourcing sector?",
+    "expected_answer": "Roughly 15%",
+    "key_fact": "accounts for roughly 15% of India’s total labour force",
+    "answerable": true,
+    "original_question": "What percentage of India's total labour force does the outsourcing industry currently account for?"
+  },
+  {
+    "id": 23,
+    "question": "Roughly what portion of Indian university graduates holding engineering degrees lack job readiness upon finishing their studies?",
+    "expected_answer": "Almost 80%",
+    "key_fact": "almost 80% of engineering graduates are unemployable on graduation",
+    "answerable": true,
+    "original_question": "What percentage of engineering graduates in India are estimated to be unemployable upon graduation?"
+  },
+  {
+    "id": 24,
+    "question": "How much funding did startup businesses in India secure during 2017?",
+    "expected_answer": "USD87 million",
+    "key_fact": "raise just USD87 million in 2017",
+    "answerable": true,
+    "original_question": "How much capital did Indian startups raise in 2017?"
+  },
+  {
+    "id": 25,
+    "question": "What is the designation of the machine intelligence framework developed by Wipro?",
+    "expected_answer": "Holmes",
+    "key_fact": "Wipro has built Holmes, an AI platform",
+    "answerable": true,
+    "original_question": "What is the name of the AI platform built by Wipro?"
+  },
+  {
+    "id": 26,
+    "question": "Which publication suggested that creating a yearly AI Readiness Index might be worth exploring?",
+    "expected_answer": "DIPP Task Force report on Artificial Intelligence",
+    "key_fact": "highlighted in the DIPP Task Force report on Artificial Intelligence",
+    "answerable": true,
+    "original_question": "Which report highlighted the possible consideration of constituting an annual AI Readiness Index?"
+  },
+  {
+    "id": 27,
+    "question": "For the 2018-2019 budget cycle, what exact monetary sum was initially assigned to NITI Aayog to roll out the National Program on AI?",
+    "expected_answer": "I don't know based on the document.",
+    "key_fact": "",
+    "answerable": false,
+    "original_question": "What specific budget allocation was originally granted to NITI Aayog for implementing the National Program on AI in the 2018-2019 financial year?"
+  },
+  {
+    "id": 28,
+    "question": "By the conclusion of 2019, how many trial proof-of-concept machine intelligence initiatives had NITI Aayog successfully finished?",
+    "expected_answer": "I don't know based on the document.",
+    "key_fact": "",
+    "answerable": false,
+    "original_question": "How many exploratory proof-of-concept AI projects were successfully completed by NITI Aayog by the end of 2019?"
+  },
+  {
+    "id": 29,
+    "question": "What quantity of artificial intelligence startup firms officially opened in India in 2022?",
+    "expected_answer": "I don't know based on the document.",
+    "key_fact": "",
+    "answerable": false,
+    "original_question": "How many AI start-ups were registered in India in 2022?"
+  },
+  {
+    "id": 30,
+    "question": "Following the release of this document, what specific syllabus modifications were made within elementary schools in India?",
+    "expected_answer": "I don't know based on the document.",
+    "key_fact": "",
+    "answerable": false,
+    "original_question": "What specific curriculum changes were implemented in Indian primary schools following the publication of this report?"
+  }
+]

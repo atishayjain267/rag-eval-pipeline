@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "What title might be given to a shared system built for gathering, compiling, labeling, and releasing models?",
+    "answerable": true,
+    "expected": "National AI Marketplace (NAIM)",
+    "answer": "Based on the provided context, the common platform could be called the National AI Marketplace (NAIM). It focuses on a three-pronged marketplace consisting of a data marketplace, a data annotation marketplace, and a deployable model marketplace/solutions marketplace.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly identifies the National AI Marketplace (NAIM) as the common platform mentioned in the text."
+  },
+  {
+    "id": 2,
+    "question": "From what foundational structure do the majority of debates regarding machine ethics originate?",
+    "answerable": true,
+    "expected": "FAT framework",
+    "answer": "Most discussions on the ethical considerations of AI are a derivation of the FAT framework, which stands for Fairness, Accountability, and Transparency.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system accurately identifies the FAT framework as the basis for AI ethical discussions, supported by the text."
+  },
+  {
+    "id": 3,
+    "question": "What state administrations have pledged massive financial investments toward advancing and integrating artificial intelligence?",
+    "answerable": true,
+    "expected": "China, USA, France and Japan",
+    "answer": "I don't know based on the document.",
+    "correct": false,
+    "faithful": true,
+    "reason": "The document explicitly lists China, USA, France, and Japan as countries that have committed public spending for AI, making the system's 'I don't know' answer incorrect."
+  },
+  {
+    "id": 4,
+    "question": "Based on the referenced EY and NASSCOM research, what proportion of laborers will perform brand-new roles or transformed tasks by the year 2022?",
+    "answerable": true,
+    "expected": "Around 46% of the workforce",
+    "answer": "Based on the EY and NASCCOM research, around 46% of the workforce will be engaged in entirely new jobs that do not exist today, or will be deployed in jobs with radically changed skillsets by the year 2022.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly states the 46% statistic and provides the exact timeframe and details supported by the text."
+  },
+  {
+    "id": 5,
+    "question": "Besides Education, Smart Cities and Infrastructure, and Smart Mobility and Transportation, what other pair of target areas is NITI Aayog focusing on for artificial intelligence solutions?",
+    "answerable": true,
+    "expected": "Healthcare and Agriculture",
+    "answer": "Based on the document, NITI Aayog is focusing on Healthcare (for increased access and affordability of quality healthcare) and Agriculture (for enhanced farming).",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system accurately identifies Healthcare and Agriculture as the sectors highlighted by NITI Aayog."
+  },
+  {
+    "id": 6,
+    "question": "Whose words are cited in the excerpt concerning upcoming commercial strategies for the upcoming 10,000 new enterprises?",
+    "answerable": true,
+    "expected": "Kevin Kelley",
+    "answer": "The words cited belong to author Kevin Kelley.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly attributes the quoted text about the next 10,000 startups to author Kevin Kelley."
+  },
+  {
+    "id": 7,
+    "question": "What entity is nearing completion to release an initiative building a nationwide collection of organized and reviewed disease-related visuals?",
+    "answerable": true,
+    "expected": "NITI Aayog",
+    "answer": "NITI Aayog is in an advanced stage for launching a programme to develop a national repository of annotated and curated pathology images.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly identifies NITI Aayog from the context."
+  },
+  {
+    "id": 8,
+    "question": "What newborn discipline deals with measuring cancer characteristics comprehensively through numerous metric picture measurements?",
+    "answerable": true,
+    "expected": "AI based Radiomics",
+    "answer": "I don't know based on the document.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly states it does not know because the expected answer is not present in the retrieved text."
+  },
+  {
+    "id": 9,
+    "question": "Across multiple Indian regions, what quantity of Aspirational Districts utilize the collaboration between NITI Aayog and IBM for forecasting harvest outcomes?",
+    "answerable": true,
+    "expected": "10 Aspirational Districts",
+    "answer": "I don't know based on the document.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly answers it does not know, as the specific district count is missing from the context."
+  },
+  {
+    "id": 10,
+    "question": "During 2016, what amount did educational institutions worldwide invest in educational technology, also known as EdTech?",
+    "answerable": true,
+    "expected": "Nearly USD160 billion",
+    "answer": "Schools globally spent nearly USD160 billion on educational technology, or EdTech, in 2016.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system accurately reflects the spending amount on EdTech in 2016 from the context."
+  },
+  {
+    "id": 11,
+    "question": "In the year 2011, approximately what fraction of inhabitants resided in municipal zones?",
+    "answerable": true,
+    "expected": "31%",
+    "answer": "Based on the provided context, the percentage of the population living in urban areas in 2011 was estimated to be 31%.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly retrieves the 2011 urban population percentage from the text."
+  },
+  {
+    "id": 12,
+    "question": "What count of urban areas has been chosen to participate in India's Smart Cities Mission?",
+    "answerable": true,
+    "expected": "99 cities",
+    "answer": "Based on the provided document, 99 cities have been selected as part of the Smart Cities Mission.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly specifies that 99 cities have been selected for the Smart Cities Mission."
+  },
+  {
+    "id": 13,
+    "question": "Between 2012 and 2017, how many railway mishaps happened because of a train coming off the tracks?",
+    "answerable": true,
+    "expected": "53%",
+    "answer": "According to official figures, more than 500 train accidents occurred between 2012 and 2017, with 53% of them due to derailment.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system answer accurately states the percentage of train accidents due to derailment based on the context."
+  },
+  {
+    "id": 14,
+    "question": "During the timeframe from 2001 through 2016, how many academic papers originated from higher education institutions?",
+    "answerable": true,
+    "expected": "86%",
+    "answer": "Based on the provided context, universities contributed 86% of all research publications from 2001 through 2016.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system answer correctly identifies that universities contributed 86% of all publications from 2001 to 2016."
+  },
+  {
+    "id": 15,
+    "question": "Out of the leading ten entities for corporate studies papers published between 2001 and 2016, which single one originated from India?",
+    "answerable": true,
+    "expected": "TCS",
+    "answer": "Based on the provided context, the only Indian company in the top 10 for research publications between 2001 and 2016 is TCS.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system answer correctly identifies TCS as the only Indian company in the top 10 based on the text."
+  },
+  {
+    "id": 16,
+    "question": "In the year 2016, which American businesses topped the globe in machine intelligence studies?",
+    "answerable": true,
+    "expected": "Microsoft, Google and IBM",
+    "answer": "Based on the provided document, the world’s leading companies in AI research in 2016 were Microsoft, Google, and IBM, all of which are US companies.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system answer accurately lists Microsoft, Google, and IBM as the leading companies in AI research in 2016."
+  },
+  {
+    "id": 17,
+    "question": "What monetary limits apply to the funding allocation for COREs for AI?",
+    "answerable": true,
+    "expected": "INR 50 crore to INR 100 crore per CORE",
+    "answer": "The financial component of COREs for AI could be to the tune of INR 50 crore – INR 100 crore per CORE. This amount should also include large-scale funding for specific projects.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system answer correctly provides the funding limits of INR 50 crore to INR 100 crore per CORE."
+  },
+  {
+    "id": 18,
+    "question": "Within machine intelligence contexts, what does the acronym ICTAI stand for?",
+    "answerable": true,
+    "expected": "International Centers for Transformational Artificial Intelligence",
+    "answer": "Within the provided context, the acronym ICTAI stands for International Centre for Transformational Artificial Intelligence.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system answer correctly defines ICTAI as International Centre for Transformational Artificial Intelligence as found in the text."
+  },
+  {
+    "id": 19,
+    "question": "Under which designated domain do Computer Vision and IoT fall?",
+    "answerable": true,
+    "expected": "Sensory AI",
+    "answer": "I don't know based on the document.",
+    "correct": false,
+    "faithful": false,
+    "reason": "The system answered that it does not know, but the provided context does not actually contain the answer to the question."
+  },
+  {
+    "id": 20,
+    "question": "What supreme administrative authority oversees ICTAIs as noted in the text?",
+    "answerable": true,
+    "expected": "ICTAI Inc",
+    "answer": "I don't know based on the document.",
+    "correct": false,
+    "faithful": false,
+    "reason": "The system answered that it does not know, but the context mentions 'ICTAI Inc.' as the overarching entity to select and fund ICTAIs."
+  },
+  {
+    "id": 21,
+    "question": "Whose progress in spoken language understanding was demonstrated via Duplex?",
+    "answerable": true,
+    "expected": "Google",
+    "answer": "Google's advances in NLP, as underlined by Duplex, demonstrated this innovation.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly identified Google as the entity whose progress in natural language processing was demonstrated via Duplex."
+  },
+  {
+    "id": 22,
+    "question": "At present, what share of the total workforce in India is employed by the business process outsourcing sector?",
+    "answerable": true,
+    "expected": "Roughly 15%",
+    "answer": "Based on the provided context, the outsourcing industry currently accounts for roughly 15% of India’s total labour force.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system accurately states that the outsourcing industry accounts for roughly 15% of India's total labor force based on the text."
+  },
+  {
+    "id": 23,
+    "question": "Roughly what portion of Indian university graduates holding engineering degrees lack job readiness upon finishing their studies?",
+    "answerable": true,
+    "expected": "Almost 80%",
+    "answer": "Almost 80% of engineering graduates in India are unemployable upon graduation, highlighting a lack of job readiness.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly states that almost 80% of engineering graduates are unemployable/lack job readiness upon graduation."
+  },
+  {
+    "id": 24,
+    "question": "How much funding did startup businesses in India secure during 2017?",
+    "answerable": true,
+    "expected": "USD87 million",
+    "answer": "Indian startups have been able to raise just USD87 million in 2017.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system accurately extracted that Indian startups raised USD87 million in 2017."
+  },
+  {
+    "id": 25,
+    "question": "What is the designation of the machine intelligence framework developed by Wipro?",
+    "answerable": true,
+    "expected": "Holmes",
+    "answer": "Wipro has built Holmes, which is an AI platform that deploys “bots” to carry out repetitive and mundane tasks.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system correctly identifies Holmes as the AI platform built by Wipro as stated in the text."
+  },
+  {
+    "id": 26,
+    "question": "Which publication suggested that creating a yearly AI Readiness Index might be worth exploring?",
+    "answerable": true,
+    "expected": "DIPP Task Force report on Artificial Intelligence",
+    "answer": "The DIPP Task Force report on Artificial Intelligence highlighted that the constitution of an annual 'AI Readiness Index' may be considered.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The system accurately identifies the DIPP Task Force report as the source suggesting the AI Readiness Index."
+  },
+  {
+    "id": 27,
+    "question": "For the 2018-2019 budget cycle, what exact monetary sum was initially assigned to NITI Aayog to roll out the National Program on AI?",
+    "answerable": false,
+    "expected": "I don't know based on the document.",
+    "answer": "I don't know based on the document.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The document does not provide the specific monetary sum assigned, so the system correctly stated it does not know."
+  },
+  {
+    "id": 28,
+    "question": "By the conclusion of 2019, how many trial proof-of-concept machine intelligence initiatives had NITI Aayog successfully finished?",
+    "answerable": false,
+    "expected": "I don't know based on the document.",
+    "answer": "I don't know based on the document.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The document lacks information on how many proof-of-concept initiatives were finished by the end of 2019, making the system's 'I don't know' answer correct."
+  },
+  {
+    "id": 29,
+    "question": "What quantity of artificial intelligence startup firms officially opened in India in 2022?",
+    "answerable": false,
+    "expected": "I don't know based on the document.",
+    "answer": "I don't know based on the document.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The document does not state the quantity of AI startups that opened in 2022, so the system appropriately answered that it does not know."
+  },
+  {
+    "id": 30,
+    "question": "Following the release of this document, what specific syllabus modifications were made within elementary schools in India?",
+    "answerable": false,
+    "expected": "I don't know based on the document.",
+    "answer": "I don't know based on the document.",
+    "correct": true,
+    "faithful": true,
+    "reason": "The document does not detail specific syllabus modifications made following its release, making the system's 'I don't know' response correct."
+  }
+]

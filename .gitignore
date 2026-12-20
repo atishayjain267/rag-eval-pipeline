@@ -1,0 +1,18 @@
+# environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# secrets - never commit these
+.env
+*.key
+
+# generated data
+chroma_db/
+emb_cache_*.npy
+progress_*.json
+rewrites_*.json
+
+# the real report is not included (download it from the publisher)
+report.pdf
