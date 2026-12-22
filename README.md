@@ -2,7 +2,9 @@
 
 A FastAPI service that answers questions about PDF documents using retrieval-augmented generation (RAG) with Google Gemini, plus an **evaluation harness** that measures how good the retrieval and the answers actually are.
 
-![Demo](docs/demo.png).
+![Answer from the report](docs/demo.png)
+
+![A question the document cannot answer](docs/demo-idk.png)
 
 Most RAG demos stop at "it answers questions". This project goes further: it runs repeatable experiments on chunking, search method, number of retrieved chunks and prompt wording, and reports what helped and what did not.
 
