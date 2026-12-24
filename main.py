@@ -5,7 +5,11 @@ from chunker import chunk_text
 from vector_store import index_chunks, search_index, collection_name
 from llm import generate_answer
 
-app = FastAPI()
+app = FastAPI(
+    title="LuciText",
+    description="Ask questions from documents. Answers are direct and clear and comes only from the document, and the project includes an evaluation harness.",
+    version="1.0.0",
+)
 
 
 def read_pdf(file: UploadFile):
@@ -74,7 +78,7 @@ def index(
 
 @app.get("/search")
 def search(
-    question: str,
+    question: str = Query(..., min_length=1),
     chunk_size: int = Query(500, ge=100, le=5000),
     overlap: int = Query(50, ge=0),
     top_k: int = Query(3, ge=1, le=10),
@@ -90,7 +94,7 @@ def search(
 
 @app.get("/ask")
 def ask(
-    question: str,
+    question: str = Query(..., min_length=1),
     chunk_size: int = Query(500, ge=100, le=5000),
     overlap: int = Query(50, ge=0),
     top_k: int = Query(5, ge=1, le=10),
