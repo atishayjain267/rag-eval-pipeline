@@ -1,4 +1,6 @@
-# LuciText
+# DocuLid
+
+# Lucid and Valid answers from your documents
 
 A FastAPI service that answers questions about PDF documents using retrieval-augmented generation (RAG) with Google Gemini, plus an **evaluation harness** that measures how good the retrieval and the answers actually are.
 

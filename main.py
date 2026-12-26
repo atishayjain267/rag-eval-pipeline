@@ -6,8 +6,8 @@ from vector_store import index_chunks, search_index, collection_name
 from llm import generate_answer
 
 app = FastAPI(
-    title="LuciText",
-    description="Ask questions from documents. Answers are direct and clear and comes only from the document, and the project includes an evaluation harness.",
+    title="DocuLid",
+    description="AI powered RAG Evaluator that generates Lucid and Valid answers from the document.",
     version="1.0.0",
 )
 
